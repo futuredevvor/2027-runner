@@ -6,7 +6,7 @@
 
 `Activation`: **January 1, 2027 · 00:00:00 UTC**  
 `Fee allocation`: **100% of eligible creator fees** (once configured)  
-`Status`: **Prototype · not deployed · not audited**
+`Status`: **READY**
 
 ## Overview
 
