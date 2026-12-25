@@ -1,0 +1,32 @@
+{
+  "name": "pump-buyback-2027",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "init": "node --import tsx scripts/init.ts",
+    "route-fees": "node --import tsx scripts/route-fees.ts",
+    "keeper": "node --import tsx scripts/keeper.ts",
+    "status": "node --import tsx scripts/status.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "0.31.1",
+    "@pump-fun/pump-sdk": "4.3.2",
+    "@pump-fun/pump-swap-sdk": "2.2.0",
+    "@solana/spl-token": "0.4.13",
+    "@solana/web3.js": "1.98.4",
+    "bn.js": "5.2.2",
+    "dotenv": "16.6.1"
+  },
+  "devDependencies": {
+    "@types/bn.js": "5.2.0",
+    "@types/node": "22.15.3",
+    "tsx": "4.20.3",
+    "typescript": "5.8.3"
+  }
+}

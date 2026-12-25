@@ -1,0 +1,16 @@
+[toolchain]
+anchor_version = "0.31.1"
+[features]
+resolution = true
+skip-lint = false
+[programs.localnet]
+buyback_2027 = "G9845UW5TfcXQDzsqus87kExkZvWLzKDR3ZVgm2onA97"
+[programs.devnet]
+buyback_2027 = "G9845UW5TfcXQDzsqus87kExkZvWLzKDR3ZVgm2onA97"
+[programs.mainnet]
+buyback_2027 = "G9845UW5TfcXQDzsqus87kExkZvWLzKDR3ZVgm2onA97"
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+[scripts]
+test = "npm test"

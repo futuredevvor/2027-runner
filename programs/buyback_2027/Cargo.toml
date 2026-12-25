@@ -1,0 +1,17 @@
+[package]
+name = "buyback_2027"
+version = "0.1.0"
+description = "Date-locked Pump.fun creator-fee buybacks"
+edition = "2021"
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "buyback_2027"
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build"]
+[dependencies]
+anchor-lang = "=0.31.1"
